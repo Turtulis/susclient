@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "modulemenu",
+  "version": "${version}",
+  "name": "Module Menu",
+  "description": "Modular client menu prototype for Minecraft 1.21.11.",
+  "authors": ["Oski"],
+  "environment": "client",
+  "entrypoints": { "client": ["pl.oski.modulemenu.ModuleMenuClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
